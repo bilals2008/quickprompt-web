@@ -195,7 +195,7 @@ export function Hero() {
             <span className="relative inline-flex size-2 rounded-full bg-primary" />
           </span>
           <span className="text-muted-foreground">
-            v3.0.0, rebuilt from the ground up
+            v3.0.1, rebuilt from the ground up
           </span>
         </div>
 
