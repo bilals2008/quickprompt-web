@@ -5,7 +5,7 @@
       "date": "November 22, 2026",
       "type": "stable",
       "changes": [
-        "Rebuilt the app on a new, lighter engine — faster startup and lower memory use",
+        "Rebuilt the app on a new, lighter engine: faster startup and lower memory use",
         "Smaller installers across Windows, macOS, and Linux",
         "All your prompts, folders, vault items, and settings carry over unchanged",
         "Automatic updates through GitHub releases"

@@ -5,7 +5,6 @@ import { Hero } from "@/components/Hero";
 
 import { Features } from "@/components/Features";
 import { Download } from "@/components/Download";
-import { PromptNest } from "@/components/PromptNest";
 import { Footer } from "@/components/Footer";
 import { ChangelogPage } from "@/components/pages/changelog-page";
 
@@ -19,8 +18,6 @@ function HomePage() {
         <Features />
 
         <Download />
-
-        <PromptNest />
       </main>
       <Footer />
     </>

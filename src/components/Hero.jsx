@@ -169,7 +169,7 @@ export function Hero() {
         {/* Radial fade from center */}
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,var(--color-primary)/[0.08],transparent)]" />
 
-        {/* Floating icons — app-relevant */}
+        {/* Floating icons, app-relevant */}
         <div className="floating-icon absolute left-[8%] top-[18%] text-primary opacity-[0.08] dark:opacity-[0.12]">
           <IconClipboard className="size-16 sm:size-20" stroke={1.5} />
         </div>
@@ -195,22 +195,22 @@ export function Hero() {
             <span className="relative inline-flex size-2 rounded-full bg-primary" />
           </span>
           <span className="text-muted-foreground">
-            v3.0.0 — rebuilt from the ground up
+            v3.0.0, rebuilt from the ground up
           </span>
         </div>
 
         {/* Title */}
         <h1 className="mb-6 flex flex-col gap-2 text-balance text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
-          <span className="hero-title-line">Save prompts.</span>
+          <span className="hero-title-line">Your prompts.</span>
           <span className="hero-title-line text-primary">
-            Copy instantly.
+            Always ready.
           </span>
         </h1>
 
         {/* Subtitle */}
         <p className="hero-subtitle mx-auto max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground md:text-xl">
           A fast, offline-first prompt manager rebuilt on a lighter engine.
-          Smaller downloads, quicker startup — just your prompts, ready to copy.
+          Smaller downloads, quicker startup. Just your prompts, ready to copy.
         </p>
 
         {/* Actions */}
@@ -250,7 +250,7 @@ export function Hero() {
           ))}
         </div>
 
-        {/* App Preview Mockup — macOS window */}
+        {/* App Preview Mockup, macOS window */}
         <div className="hero-preview mt-14 sm:mt-18 w-full max-w-4xl mx-auto">
           <div
             className="relative overflow-hidden rounded-2xl bg-background/90 backdrop-blur-sm pt-1.5 shadow-2xl shadow-primary/5"
@@ -311,7 +311,7 @@ export function Hero() {
                   { title: "Design System Audit", preview: "Review all components for visual consistency..." },
                   { title: "API Documentation v2", preview: "Generate OpenAPI-compliant docs..." },
                   { title: "User Research Script", preview: "Semi-structured interview questions..." },
-                  { title: "Release Notes — v2.1", preview: "Summarize all changes since last patch..." },
+                  { title: "Release Notes v2.1", preview: "Summarize all changes since last patch..." },
                   { title: "Brand Voice Guidelines", preview: "Tone, vocabulary, and messaging rules..." },
                 ].map((item, i) => (
                   <div

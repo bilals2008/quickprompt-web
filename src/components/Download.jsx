@@ -211,7 +211,7 @@ export function Download() {
           </h2>
 
           <p className="dl-subtitle mx-auto mt-5 max-w-lg text-base leading-relaxed text-muted-foreground">
-            Rebuilt on a lighter engine — smaller installers, faster startup,
+            Rebuilt on a lighter engine: smaller installers, faster startup,
             same data. Auto-updates keep you current, no account required.
           </p>
 

@@ -63,7 +63,7 @@ export function PromptNest() {
               </h2>
 
               <p className="mx-auto mt-4 max-w-md text-pretty text-base text-muted-foreground leading-relaxed">
-                Prompt Nest is a full prompt library — organize with folders,
+                Prompt Nest is a full prompt library: organize with folders,
                 tag everything, search instantly, and keep your prompts ready to
                 copy.
               </p>

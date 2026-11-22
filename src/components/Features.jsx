@@ -289,7 +289,7 @@ export function Features() {
                     isEven ? "md:order-2" : "md:order-1"
                   }`}
                 >
-                  {/* Ambient glow behind the mockup — expands & intensifies on hover */}
+                  {/* Ambient glow behind the mockup, expands and intensifies on hover */}
                   <div
                     className="absolute -inset-4 rounded-3xl pointer-events-none blur-3xl"
                     style={{

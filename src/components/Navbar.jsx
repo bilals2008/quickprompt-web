@@ -75,7 +75,7 @@ export function Navbar() {
           </div>
         </Link>
 
-        {/* Desktop Nav — pill bar */}
+        {/* Desktop Nav, pill bar */}
         <div className="hidden items-center gap-0.5 rounded-full border border-border/50 bg-card/50 p-1 shadow-[0_2px_24px_rgba(0,0,0,0.06)] backdrop-blur-xl transition-all duration-300 md:flex">
           {LINKS.map((l) =>
             l.href.startsWith("#") ? (

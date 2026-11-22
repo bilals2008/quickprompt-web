@@ -142,7 +142,7 @@ export function ChangelogPage() {
               Changelog
             </h1>
             <p className="mt-2 text-sm text-muted-foreground">
-              Every release, every improvement — tracked.
+              Every release, every improvement, tracked.
             </p>
           </div>
 
