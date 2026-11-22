@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "3.0.0",
+      "date": "November 22, 2026",
+      "type": "stable",
+      "changes": [
+        "Rebuilt the app on a new, lighter engine — faster startup and lower memory use",
+        "Smaller installers across Windows, macOS, and Linux",
+        "All your prompts, folders, vault items, and settings carry over unchanged",
+        "Automatic updates through GitHub releases"
+      ]
+    },
+    {
       "version": "2.0.0",
       "date": "September 13, 2026",
       "type": "stable",

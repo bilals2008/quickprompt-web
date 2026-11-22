@@ -211,8 +211,8 @@ export function Download() {
           </h2>
 
           <p className="dl-subtitle mx-auto mt-5 max-w-lg text-base leading-relaxed text-muted-foreground">
-            Lightweight, fast, and private. Auto-updates keep you on the latest
-            version — no account required.
+            Rebuilt on a lighter engine — smaller installers, faster startup,
+            same data. Auto-updates keep you current, no account required.
           </p>
 
           <div className="dl-subtitle mt-4 flex flex-wrap items-center justify-center gap-3">

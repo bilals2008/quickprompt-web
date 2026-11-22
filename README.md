@@ -18,7 +18,7 @@ A fast, private prompt manager — save, search, and reuse prompts instantly.
 - ⌨️ **Keyboard-First** — navigate without touching the mouse
 - ⭐ **Favorites** — star your most-used prompts
 - 🏷️ **Smart Tags** — organize with tags and autocomplete
-- 🚀 **Blazing Fast** — Electron + SQLite, launches instantly
+- 🚀 **Blazing Fast** — Tauri + Rust + SQLite, tiny installer and instant launch
 
 ## 📦 Tech Stack
 

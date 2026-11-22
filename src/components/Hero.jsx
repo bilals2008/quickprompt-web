@@ -195,7 +195,7 @@ export function Hero() {
             <span className="relative inline-flex size-2 rounded-full bg-primary" />
           </span>
           <span className="text-muted-foreground">
-            Now available for Windows & macOS
+            v3.0.0 — rebuilt from the ground up
           </span>
         </div>
 
@@ -209,8 +209,8 @@ export function Hero() {
 
         {/* Subtitle */}
         <p className="hero-subtitle mx-auto max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground md:text-xl">
-          A fast, offline-first prompt manager. No accounts, no cloud — just
-          your prompts, ready to copy.
+          A fast, offline-first prompt manager rebuilt on a lighter engine.
+          Smaller downloads, quicker startup — just your prompts, ready to copy.
         </p>
 
         {/* Actions */}
