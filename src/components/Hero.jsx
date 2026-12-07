@@ -18,6 +18,7 @@ import {
   IconDots,
 } from "@tabler/icons-react";
 import { Link } from "@/components/ui/link";
+import { useLatestRelease } from "@/hooks/use-latest-release";
 
 const TRUST_ITEMS = [
   { icon: IconShieldCheck, text: "No accounts needed" },
@@ -27,6 +28,7 @@ const TRUST_ITEMS = [
 
 export function Hero() {
   const containerRef = useRef(null);
+  const { version } = useLatestRelease();
 
   useGSAP(
     () => {
@@ -195,7 +197,7 @@ export function Hero() {
             <span className="relative inline-flex size-2 rounded-full bg-primary" />
           </span>
           <span className="text-muted-foreground">
-            v3.0.1, rebuilt from the ground up
+            v{version} · free &amp; open source
           </span>
         </div>
 
